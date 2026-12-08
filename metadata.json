@@ -1,0 +1,6 @@
+{
+  "name": "智聯節點編排 — IoT 規則與告警視覺化系統",
+  "description": "可自定義的物聯網節點編輯系統，支援輸入點位、規則設定、輸出轉換、串接次級規則與分級告警的即時模擬與編排。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
